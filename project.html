@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Meals</title>
+    <style>
+        body{
+            background-color: rgb(229, 228, 227);
+        }
+        header{
+            color: white;
+            text-align: center;
+            background-color: green;
+            padding: 10px;
+        }
+        nav{
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        a{
+            color: green;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px;
+        }
+        .main h1{
+            color: green;
+            border-left: 5px solid green;
+            padding-left: 20px;
+        }
+        .main{
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        img{
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+        h2{
+            padding-left: 30px;
+            color: green;
+        }
+        .card{
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        #nutrition h1{
+            color: green;
+            border-left: 5px solid green;
+            padding-left: 20px;
+        }
+        .nutrition-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        .nutrition-table td, .nutrition-table th {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        .card:hover{
+            transform: translateY(-10px);
+        }
+        footer{
+            text-align: center;
+            background: green;
+            color: white;
+            padding: 10px;
+        }
+
+    </style>
+    <link rel="icon" href="healthy food icon.jpg">
+</head>
+<body>
+    <header>
+        <h1>Healthy Recipes</h1>
+        <p>Eat Clean. Stay Lean. Feel Great.</p>
+    </header>
+    <nav>
+        <a href="#recipes">Recipes</a>
+        <a href="#nutrition">Nutrition</a>
+        <a href="#tips">Tips</a>
+    </nav>
+    <div class="main" id="recipes">
+        <h1>Popular Healthy Recipes</h1>
+        <div class="grid">
+            <div class="card">
+                <img src="https://cdn.loveandlemons.com/wp-content/uploads/2024/07/avocado-salad.jpg">
+                <h2>Avocado Salad Bowl</h2>  
+                <p>A refresshing bowl with Avacado, tomatoes and greens</p>
+            </div>
+            <div class="card">
+                <img src="https://nenaswellnesscorner.com/wp-content/uploads/2023/07/Oatmeal-with-fruit-n1.jpg">
+                <h2>Fruits and Oat breakfast</h2>
+                <p>High-fiber breakfast with berries and oats.</p>
+            </div>
+            <div class="card">
+                <img src="https://www.wellplated.com/wp-content/uploads/2018/01/Easy-Whole30-Vegetarian-Recipe-Power-Bowl.jpg">
+                <h2>Veggie Power Bowl</h2>
+                <p>A balanced mix of vegetables and proteins.</p>
+            </div>
+            <div class="card">
+                <img src="https://simply-delicious-food.com/wp-content/uploads/2021/10/Chicken-shawarma-salad-4.jpg">
+                <h2>Chicken Shawarma Salad</h2>
+                <p>A bright, robust salad that can be made with leftover chicken.</p>
+            </div>
+            <div class="card">
+                <img src="https://foodandmood.blog/app/uploads/2024/09/spicy-carrot-red-lentils-soup-14.webp">
+                <h2>Carrot and Red Lentil soup</h2>
+                <p>A simple, healthy, and high-fiber soup.</p>
+            </div>
+            <div class="card">
+                <img src="https://www.cookingclassy.com/wp-content/uploads/2018/04/Overnight-Oats-12.jpg">
+                <h2>Overnight Oats</h2>
+                <p>A simple, make-ahead breakfast option that can be customized with various fruits and nuts.</p>
+            </div>
+        </div>
+    </div>
+    <div class="main"id="nutrition">
+        <h1>Nutrition Facts</h1>
+        <table class="nutrition-table">
+            <tr>
+                <th>Nutrient</th>
+                <th>Daily Requirement</th>
+            </tr>
+            <tr>
+                <td>Protein</td>
+                <td>50g</td>
+            </tr>
+            <tr>
+                <td>Fiber</td>
+                <td>25-30g</td>
+            </tr>
+            <tr>
+                <td>Carbohydrates</td>
+                <td>275g</td>
+            </tr>
+            <tr>
+                <td>Healthy Fats</td>
+                <td>65g</td>
+            </tr>
+        </table>
+    </div>
+    <div class="main"id="tips">
+        <h1>Healthy tips</h1>
+        <ul>
+            <li>Drink at least 8 glasses of water daily.</li>
+            <li>Include vegetables in every meal.</li>
+            <li>Avoid fried and processed foods.</li>
+            <li>Choose whole grains over refined ones.</li>
+        </ul>
+    </div>
+    <footer>
+        &copy; 2025 Healthy Meals | Eat Smart, Live Better
+    </footer>
+</body>
+</html>
